@@ -1,0 +1,22 @@
+# Godot 4 project metadata/cache
+.godot/
+
+# Imported asset cache
+*.import
+
+# Mono/.NET (if enabled later)
+.mono/
+data_*/
+
+# Exported binaries/packages
+*.exe
+*.pck
+*.apk
+*.aab
+*.ipa
+*.x86_64
+*.x86_32
+*.arm64
+*.wasm
+*.zip
+*.tar.gz
