@@ -481,7 +481,7 @@ func _create_board_backplates() -> void:
 	for row in range(SIZE):
 		for col in range(SIZE):
 			var plate := ColorRect.new()
-			plate.color = Color(0.12, 0.13, 0.15, 1.0)
+			plate.color = Color(0.80, 0.90, 0.98, 1.0)
 			plate.custom_minimum_size = Vector2(TILE_SIZE, TILE_SIZE)
 			plate.size = plate.custom_minimum_size
 			plate.position = _cell_position(row, col)
