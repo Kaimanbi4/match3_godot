@@ -20,3 +20,4 @@ data_*/
 *.wasm
 *.zip
 *.tar.gz
+android/
